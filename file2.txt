@@ -1,0 +1,5 @@
+it
+cse
+aiml
+ds
+ece
